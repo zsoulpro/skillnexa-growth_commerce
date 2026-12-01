@@ -1,0 +1,43 @@
+.table-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+}
+.table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.table thead th {
+  background: #edf3f1;
+  color: var(--text-muted);
+  font-size: 11px;
+  text-align: left;
+  padding: 10px var(--sp-1);
+}
+.table thead th:first-child {
+  border-radius: 8px 0 0 8px;
+}
+.table thead th:last-child {
+  border-radius: 0 8px 8px 0;
+}
+.table td,
+.table__order {
+  padding: 14px var(--sp-1);
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.is-paid {
+  color: var(--accent);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

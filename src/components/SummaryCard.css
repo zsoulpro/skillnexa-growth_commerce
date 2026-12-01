@@ -1,0 +1,25 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--sp-3);
+}
+.card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 6px;
+  background: #dff3ef;
+}
+.card__title {
+  margin: var(--sp-1) 0 4px;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+.card__value {
+  font-size: 24px;
+  font-weight: 700;
+}
